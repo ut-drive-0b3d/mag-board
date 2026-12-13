@@ -1,0 +1,134 @@
+Third-party notices for mag
+
+These components retain their original terms. The notices applicable to the
+compiled firmware accompany both the ELF and HEX in the GitHub Actions
+artifact.
+
+STMicroelectronics - CubeMX and EEPROM emulation
+
+Applies to the ST-generated portions identified in Src/ and Inc/ and to
+Appl/eeprom.c and Appl/eeprom.h.
+
+Copyright (c) 2018 STMicroelectronics International N.V.
+Copyright (c) 2016 STMicroelectronics International N.V.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted, provided that the following conditions are met:
+
+1. Redistribution of source code must retain the above copyright notice,
+   this list of conditions and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+3. Neither the name of STMicroelectronics nor the names of other
+   contributors to this software may be used to endorse or promote products
+   derived from this software without specific written permission.
+4. This software, including modifications and/or derivative works of this
+   software, must execute solely and exclusively on microcontroller or
+   microprocessor devices manufactured by or for STMicroelectronics.
+5. Redistribution and use of this software other than as permitted under
+   this license is void and will automatically terminate your rights under
+   this license.
+
+THIS SOFTWARE IS PROVIDED BY STMICROELECTRONICS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS, IMPLIED OR STATUTORY WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NON-INFRINGEMENT OF THIRD PARTY INTELLECTUAL PROPERTY
+RIGHTS ARE DISCLAIMED TO THE FULLEST EXTENT PERMITTED BY LAW. IN NO EVENT
+SHALL STMICROELECTRONICS OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA,
+OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING
+NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE,
+EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+STMicroelectronics - STM32F4 HAL and CMSIS device support
+
+See Drivers/STM32F4xx_HAL_Driver/, the BSD-licensed headers and startup
+sources in Drivers/CMSIS/Device/ST/STM32F4xx/, Src/system_stm32f4xx.c,
+Src/stm32f4xx_it.c, Inc/stm32f4xx_it.h and Inc/stm32f4xx_hal_conf.h.
+
+Copyright (c) 2017 STMicroelectronics
+Copyright (c) 2018 STMicroelectronics
+
+Redistribution and use in source and binary forms, with or without modification,
+are permitted provided that the following conditions are met:
+  1. Redistributions of source code must retain the above copyright notice,
+     this list of conditions and the following disclaimer.
+  2. Redistributions in binary form must reproduce the above copyright notice,
+     this list of conditions and the following disclaimer in the documentation
+     and/or other materials provided with the distribution.
+  3. Neither the name of STMicroelectronics nor the names of its contributors
+     may be used to endorse or promote products derived from this software
+     without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Arm Limited - CMSIS Core and DSP
+
+The CMSIS Core header notices are in Drivers/CMSIS/Include/. See the
+upstream license texts in Drivers/CMSIS/DSP_Lib/license.txt for the DSP
+sources and Drivers/CMSIS/Lib/license.txt for the prebuilt DSP archives.
+The prebuilt archives match this upstream revision and are not linked into
+the mag firmware.
+https://github.com/ARM-software/CMSIS_4/tree/f2cad4345783c948ed4a7f5cdb02cdc0856366f1/CMSIS/Lib
+
+Copyright (c) 2009 - 2015 ARM LIMITED
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+   modification, are permitted provided that the following conditions are met:
+   - Redistributions of source code must retain the above copyright
+     notice, this list of conditions and the following disclaimer.
+   - Redistributions in binary form must reproduce the above copyright
+     notice, this list of conditions and the following disclaimer in the
+     documentation and/or other materials provided with the distribution.
+   - Neither the name of ARM nor the names of its contributors may be used
+     to endorse or promote products derived from this software without
+     specific prior written permission.
+
+   THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+   AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+   IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+   ARE DISCLAIMED. IN NO EVENT SHALL COPYRIGHT HOLDERS AND CONTRIBUTORS BE
+   LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
+   CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+   SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS
+   INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN
+   CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+   ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE
+   POSSIBILITY OF SUCH DAMAGE.
+
+STMicroelectronics - CMSIS-SVD device description
+
+.utils/STM32F446.svd is Copyright (c) 2024 STMicroelectronics and is
+licensed under Apache-2.0. The license text is alongside the SVD in
+.utils/STM32F446.svd.LICENSE.txt. The SVD is used by the debugger in the
+development checkout. The release archives exclude the .utils directory.
+
+STMicroelectronics - IAR linker templates
+
+The .icf files under Drivers/CMSIS/Device/ST/STM32F4xx/Source/Templates/
+iar/linker/ match STMicroelectronics cmsis-device-f4 v2.6.3. See the
+Apache-2.0 License.md alongside those templates. The GNU Make build does
+not use the IAR templates.
+https://github.com/STMicroelectronics/cmsis-device-f4/tree/v2.6.3/Source/Templates/iar/linker
+
+Arm GNU Toolchain 9-2020-q2-update - linked runtime
+
+The firmware links runtime code from GCC and Newlib/Libgloss. Their
+notices, including the GCC Runtime Library Exception, are in the
+toolchain's share/doc/gcc-arm-none-eabi/license.txt. The workflow
+includes that file as ARM-GNU-TOOLCHAIN-LICENSE.txt. Include it together
+with LICENSE and this file when distributing a local firmware build.
